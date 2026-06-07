@@ -1,0 +1,12 @@
+{
+    "name": "com.umo.network",
+    "version": "0.3.0",
+    "displayName": "Umo Network",
+    "description": "生产级网络系统 — UnityWebRequest 封装、请求队列、并发控制、指数退避重试、JSON 自动序列化。基于 com.umo.common 和 com.umo.managers 构建。",
+    "unity": "6000.0",
+    "keywords": ["network", "http", "rest", "retry", "queue"],
+    "dependencies": {
+        "com.umo.core": "0.3.0",
+        "com.umo.core": "0.3.0"
+    }
+}

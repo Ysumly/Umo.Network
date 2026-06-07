@@ -1,0 +1,12 @@
+{
+    "name": "Umo.network.Editor",
+    "rootNamespace": "Umo.network",
+    "references": [
+        "Umo.network.Runtime"
+    ],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "autoReferenced": true
+}
